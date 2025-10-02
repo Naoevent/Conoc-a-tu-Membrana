@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conoce tu Membrana Plasmática</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carga de Lucide Icons (para íconos) -->
+    <script type="module">
+      import * as icons from 'https://unpkg.com/lucide@latest/dist/esm/lucide.js';
+      const iconNodes = document.querySelectorAll('[data-lucide]');
+      iconNodes.forEach(node => {
+          const iconName = node.getAttribute('data-lucide');
+          const icon = icons[iconName];
+          if (icon) {
+              node.innerHTML = icon.toSvg({ class: node.className, width: node.getAttribute('data-size') || 24, height: node.getAttribute('data-size') || 24 });
+          }
+      });
+    </script>
+    <style>
+        /* Configuración de la fuente Inter y scroll suave */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #f7fee7; /* Verde muy claro para el fondo */
+        }
+        /* Estilo para los anchors al hacer hover */
+        .nav-link:hover {
+            opacity: 0.8;
+            transform: translateY(-1px);
+        }
+        /* Estilo para el contenedor de la sección, aplicando un borde y sombra sutil */
+        .section-card {
+            background-color: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-left: 8px solid #3f6212; /* Borde verde oscuro */
+            transition: transform 0.3s ease-in-out;
+        }
+        .section-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Estilo responsivo para la imagen */
+        .responsive-image-container {
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            border-radius: 0.75rem;
+            margin-top: 1rem;
+        }
+        @media (min-width: 768px) {
+            .responsive-image-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Barra de Navegación Fija (Top-Right) -->
+    <header class="sticky top-0 z-50 bg-green-900 shadow-lg text-white">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <h1 class="text-2xl font-bold tracking-tight text-lime-300">Conoce tu Membrana Plasmática</h1>
+
+            <!-- Menú de Navegación -->
+            <nav class="mt-3 md:mt-0 flex flex-wrap justify-center space-x-4 md:space-x-6 text-sm font-medium">
+                <a href="#estructura" class="nav-link flex items-center transition duration-300 ease-in-out hover:text-lime-300">
+                    <span data-lucide="building" class="mr-1" data-size="18"></span>Estructura
+                </a>
+                <a href="#pasivo" class="nav-link flex items-center transition duration-300 ease-in-out hover:text-lime-300">
+                    <span data-lucide="droplet" class="mr-1" data-size="18"></span>Transporte Pasivo
+                </a>
+                <a href="#activo_masa" class="nav-link flex items-center transition duration-300 ease-in-out hover:text-lime-300">
+                    <span data-lucide="zap" class="mr-1" data-size="18"></span>Transporte Activo
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="container mx-auto px-4 py-10 lg:py-16">
+
+        <!-- Banner Introductorio -->
+        <div class="bg-green-700 text-white p-6 md:p-10 rounded-xl mb-10 shadow-2xl">
+            <h2 class="text-3xl md:text-4xl font-extrabold mb-3">La Barrera Inteligente de la Célula</h2>
+            <p class="text-green-100 text-lg">
+                Explora el mundo de la membrana plasmática, una estructura que siempre se mueve y vital que define los límites de la vida de la célula y regula con precisión qué entra y qué sale. Te invitamos a leer lo que estuvimos estudiando estos últmos meses, que quedo re cheto.
+            </p>
+        </div>
+
+        <!-- SECCIÓN 1: Estructura de la Membrana Plasmática -->
+        <section id="estructura" class="section-card">
+            <h3 class="text-3xl font-bold text-green-800 mb-4 flex items-center">
+                <span data-lucide="building" class="mr-3 text-green-600" data-size="30"></span>Estructura de la Membrana Plasmática
+            </h3>
+            <p class="mb-4 leading-relaxed">
+                La membrana plasmática es una estructura presente en todas las células. Su función principal es regular el pasaje de sustancias a través de ella.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-6 items-start">
+                <div>
+                    <p class="mb-2 leading-relaxed">
+                        El modelo actualmente aceptado para describir su organización se denomina Modelo del Mosaico Fluido.
+                        Los componentes principales de la membrana plasmática son lípidos, proteínas y colesterol.
+                    </p>
+                    <p class="mb-2 leading-relaxed bg-green-50 p-3 rounded-lg border-l-4 border-green-500">
+                        Los fosfolípidos están formados por una cabeza hidrofílica (afín al agua) y dos colas hidrofóbicas (que repelen el agua), formando la bicapa lipídica.
+                    </p>
+                    <p class="mb-2 leading-relaxed">
+                        El colesterol es un lípido que tiene la función de darle rigidez a la membrana plasmática. El colesterol se ubica entre las colas de los fosfolípidos.
+                    </p>
+                    <p class="mb-2 leading-relaxed">
+                        La membrana se clasifica como semipermeable, lo que significa que permite el pasaje de algunas sustancias, pero de otras no. Los carriers son un tipo de proteínas integrales de la membrana, esenciales para el paso selectivo. Las membranas pueden clasificarse como impermeables, permeables o semipermeables.
+                    </p>
+                </div>
+                <!-- Imagen de la Bicapa Lipídica (subida por el usuario) -->
+                <div class="responsive-image-container flex items-center justify-center bg-green-200 h-96">
+                    <img src="bicapa.png" alt="Esquema del Modelo del Mosaico Fluido" class="w-full h-full object-contain rounded-lg p-2 bg-white">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: Transporte Pasivo -->
+        <section id="pasivo" class="section-card">
+            <h3 class="text-3xl font-bold text-green-800 mb-4 flex items-center">
+                <span data-lucide="droplet" class="mr-3 text-green-600" data-size="30"></span>Transporte Pasivo
+            </h3>
+
+            <p class="mb-4 leading-relaxed">
+                El transporte pasivo es un mecanismo en el que las células no utilizan energía (ATP). Las moléculas en el transporte pasivo se mueven a favor del gradiente de concentración (de donde hay más a donde hay menos).
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-6 items-start">
+                <div>
+                    <h4 class="text-xl font-semibold text-green-700 mb-2">Mecanismos sin Gasto de Energía:</h4>
+                    <ul class="list-disc list-inside space-y-2 ml-4">
+                        <li>
+                            Difusión Simple: Es el mecanismo por el cual gases como el O2 y el CO2 atraviesan la membrana a favor del gradiente.
+                        </li>
+                        <li>
+                            Difusión Simple de Iones: Ocurre cuando los iones atraviesan la membrana a favor del gradiente de concentración.
+                        </li>
+                        <li>
+                            Difusión Facilitada: Ocurre sin gasto de energía, pero requiere de proteínas transportadoras (carriers). Este mecanismo es realizado por moléculas grandes y polares.
+                        </li>
+                    </ul>
+                    <p class="mt-4 leading-relaxed bg-green-50 p-3 rounded-lg border-l-4 border-green-500">
+                        Concepto Clave: Una solución es hipertónica cuando su concentración es mayor que la concentración de la solución de referencia (por ejemplo, el interior de la célula).
+                    </p>
+                </div>
+                <!-- Imagen de Transporte Pasivo (subida por el usuario) -->
+                <div class="responsive-image-container flex items-center justify-center bg-green-200 h-96">
+                    <img src="pasivo.gif" alt="Esquema de Difusión Simple y Facilitada" class="w-full h-full object-contain rounded-lg p-2 bg-white">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: Transporte Activo y Transporte en Masa -->
+        <section id="activo_masa" class="section-card">
+            <h3 class="text-3xl font-bold text-green-800 mb-4 flex items-center">
+                <span data-lucide="zap" class="mr-3 text-green-600" data-size="30"></span>Transporte Activo y Transporte en Masa
+            </h3>
+
+            <div class="grid md:grid-cols-2 gap-6 items-start">
+                <div>
+                    <h4 class="text-xl font-semibold text-green-700 mb-2">Transporte Activo (Con Gasto de Energía)</h4>
+                    <p class="mb-2 leading-relaxed">
+                        El transporte activo se diferencia del transporte pasivo porque requiere energía (ATP). Los mecanismos de transporte activo se caracterizan porque las células consumen energía en forma de ATP.
+                    </p>
+                    <p class="mb-2 leading-relaxed bg-green-50 p-3 rounded-lg border-l-4 border-green-500">
+                        El transporte por bombas es un tipo de transporte activo que se realiza en contra del gradiente de concentración. La molécula que proporciona la energía necesaria es el ATP. Un ejemplo clave es la Bomba de sodio/potasio.
+                    </p>
+
+                    <h4 class="text-xl font-semibold text-green-700 mt-4 mb-2">Transporte en Masa (Moléculas muy grandes)</h4>
+                    <p class="mb-2 leading-relaxed">
+                        Los tipos de transporte en masa son la endocitosis y la exocitosis.
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 ml-4">
+                        <li>
+                            Endocitosis: Consiste en que las sustancias son transportadas del exterior al interior de las células. Se divide en Pinocitosis (transporte de sustancias líquidas, sin tener en cuenta el gradiente) y Fagocitosis (captura de partículas grandes o sólidas).
+                        </li>
+                        <li>
+                            Exocitosis: Proceso inverso, liberación de sustancias al exterior de la célula.
+                        </li>
+                    </ul>
+                    <p class="mt-4 font-bold text-green-800">
+                        La principal diferencia entre el transporte pasivo y el transporte activo es que en el pasivo las células no utilizan energía y en el activo sí.
+                    </p>
+                </div>
+                <!-- Imagen de Transporte Activo (subida por el usuario) -->
+                <div class="responsive-image-container flex items-center justify-center bg-green-200 h-96">
+                    <img src="activo.gif" alt="Esquema de Cotransporte Activo de Sodio y Glucosa" class="w-full h-full object-contain rounded-lg p-2 bg-white">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="bg-green-900 text-white text-center p-6 mt-10">
+        <p class="text-sm font-light text-white-300">
+            Hecho por alumnos de 5to Naturales
+        </p>
+    </footer>
+
+</body>
+</html>
